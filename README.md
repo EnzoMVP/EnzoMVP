@@ -22,7 +22,7 @@ Estudante de Ciência da Computação na UFF, focado em dados, IA e machine lear
 - [Classificador de aves da Mata Atlântica](https://github.com/EnzoMVP/atlantic-forest-bird-identifier) (em andamento)
 
 **Feitos com agentes de IA**
-- Geocita <!-- trocar por [Geocita](link) quando o repositório ficar público -->
+- [Geocita](https://github.com/EnzoMVP/geocita-portfolio)
 - [Capricha](https://github.com/EnzoMVP/saas-idea)
 - [LampRemote](https://github.com/EnzoMVP/lamp-remote-control)
 
