@@ -25,3 +25,6 @@ Estudante de Ciência da Computação na UFF, focado em dados, IA e machine lear
 - Geocita <!-- trocar por [Geocita](link) quando o repositório ficar público -->
 - [Capricha](https://github.com/EnzoMVP/saas-idea)
 - [LampRemote](https://github.com/EnzoMVP/lamp-remote-control)
+
+**Estudos**
+- [CS50's Introduction to AI with Python (Harvard)](https://github.com/EnzoMVP/Harvard-CS50-AI)
